@@ -218,7 +218,7 @@ footer p{margin:0 0 4px;opacity:.85}
 
   <section class="block" id="escala-12x36" aria-labelledby="s12">
     <h2 id="s12">Simulador da escala 12x36</h2>
-    <p class="lead">Confira a média semanal da escala 12x36 nas duas etapas da nova regra. Pela Emenda, regimes diferenciados como a 12x36 se adequam por acordo ou convenção coletiva e precisarão caber em 40 h semanais até 16/12/2027.</p>
+    <p class="lead">Confira a média semanal da escala 12x36 nas duas etapas da nova regra. A 12x36 continua válida quando prevista em acordo ou convenção coletiva (Portaria MTE 2.041/2026). Se a média passar do limite semanal, as horas excedentes precisam ser compensadas ou pagas como extras.</p>
     <div class="g12">
       <label>Entrada do plantão<input class="hr" id="x_ent" inputmode="numeric" maxlength="5" placeholder="hh:mm"><span class="h">Formato 24 horas</span></label>
       <label>Saída do plantão<input class="hr" id="x_sai" inputmode="numeric" maxlength="5" placeholder="hh:mm"><span class="h">Na 12x36, 12 horas após a entrada</span></label>
@@ -241,7 +241,7 @@ footer p{margin:0 0 4px;opacity:.85}
       <p><strong>Novas datas: 42 h a partir de 16/12/2026 e 40 h a partir de 16/12/2027.</strong> Pela decisão liminar do STF de 12/11/2026, se não houver acordo ou convenção coletiva firmados até 15/12/2026, as 42 h podem ser feitas em 5 dias de 8h24, sem hora extra sobre os 24 minutos, até 15/12/2027. Havendo acordo ou convenção, vale o que foi negociado: confira a da sua categoria. Já é possível adotar 40 horas desde agora, sem reduzir o salário e com aditivo contratual.</p>
     </div>
     <div class="callout">
-      <p><strong>Escala 12x36 ou jornada já reduzida?</strong> Por enquanto, a jornada atual é mantida e muda apenas o divisor para 200 h/mês, quando o atual for maior. A escala 12x36 também precisará ser revisada até 15/12/2027 para ficar dentro das 40 h semanais: verifique com o sindicato da categoria. O STF determinou uma lei específica para regimes diferenciados em até 180 dias.</p>
+      <p><strong>Escala 12x36 ou jornada já reduzida?</strong> A jornada atual é mantida e muda apenas o divisor para 200 h/mês, quando o atual for maior. Pela Portaria MTE 2.041/2026, a 12x36 continua válida, inclusive em atividade insalubre; se a média mensal passar do novo limite semanal, as horas excedentes devem ser compensadas ou pagas como extras, conforme o acordo ou a convenção da categoria.</p>
     </div>
     <details open>
       <summary>O que o simulador confere</summary>
@@ -251,10 +251,10 @@ footer p{margin:0 0 4px;opacity:.85}
         <li>Jornada diária: até 8 horas. Na etapa 1 (42 h), até 8h24 por dia em 5 dias é permitido sem hora extra até 15/12/2027 se não houver acordo ou convenção coletiva firmados (decisão liminar do STF); havendo, vale o negociado. Outras compensações precisam ser aprovadas por acordo coletivo; verifique com o sindicato da categoria.</li>
         <li>Intervalo: mínimo de 1 hora (máximo de 2, salvo acordo ou convenção) para jornadas acima de 6 horas, e de 15 minutos para jornadas entre 4 e 6 horas.</li>
         <li>Descanso entre jornadas: no mínimo 11 horas entre a saída e a próxima entrada; após folga, 11 horas mais 24 horas por dia de folga.</li>
-        <li>Folgas: 1 descanso semanal hoje e 2 dias de descanso remunerado por semana nas novas regras, preferencialmente com um deles no domingo, sem passar de 6 dias seguidos de trabalho.</li>
+        <li>Folgas: 1 descanso semanal hoje e 2 dias de descanso remunerado por semana nas novas regras, preferencialmente com um deles no domingo, sem passar de 6 dias seguidos de trabalho. Com folgas variáveis por acordo, o mês deve ter ao menos 9 dias de repouso (8 em fevereiro). Domingo de folga ao menos 1 vez a cada 4 semanas (a cada 3 no comércio e a cada 2 para mulheres); trabalho em dia de repouso sem folga na mesma semana é pago em dobro.</li>
         <li>Trabalho noturno (22h às 5h): tem regras próprias e precisa ser analisado com a Razonet. As horas mostradas já consideram a hora noturna reduzida (52 minutos e 30 segundos).</li>
         <li>Prazo das 42 h: a jornada de 40 h vale para todos a partir de 16/12/2027.</li>
-        <li>Escala 12x36 e jornadas já reduzidas: por enquanto mantêm a jornada atual e muda apenas o divisor para 200 h/mês, quando o atual for maior. A 12x36 precisará ser revisada até 15/12/2027 para ficar dentro das 40 h semanais, com o sindicato da categoria.</li>
+        <li>Escala 12x36 e jornadas já reduzidas: mantêm a jornada atual e muda apenas o divisor para 200 h/mês, quando o atual for maior. A 12x36 continua válida (Portaria MTE 2.041/2026); média acima do limite deve ser compensada ou paga como extra, conforme o acordo ou a convenção.</li>
         <li>A convenção coletiva da categoria pode trazer regras próprias de escala, compensação e trabalho aos domingos e feriados, e deve ser conferida.</li>
       </ul>
     </details>
@@ -352,8 +352,8 @@ footer p{margin:0 0 4px;opacity:.85}
     });
 
     const sun=wk.filter(w=>!w[6].on).length;
-    if(sun===0) add('aviso','Nenhum domingo de folga na escala. O descanso deve ser preferencialmente no domingo e, no comércio, é obrigatório ao menos um domingo de folga a cada três semanas.');
-    else if(sun<Wn) add('info',`Folga em ${sun} de ${Wn} domingos do ciclo. No comércio, é obrigatório ao menos um domingo de folga a cada três semanas.`);
+    if(sun===0) add('aviso','Nenhum domingo de folga na escala. O descanso deve ser preferencialmente no domingo: ao menos 1 domingo de folga a cada 4 semanas, a cada 3 semanas no comércio e a cada 2 semanas para mulheres (Portaria MTE 2.041/2026).');
+    else if(sun<Wn) add('info',`Folga em ${sun} de ${Wn} domingos do ciclo. Regra geral: ao menos 1 domingo de folga a cada 4 semanas; no comércio, a cada 3; para mulheres, a cada 2.`);
     else add('ok','Folga em todos os domingos.');
 
     const flat=wk.flat(), n=flat.length;
@@ -534,12 +534,12 @@ footer p{margin:0 0 4px;opacity:.85}
     else if(iv<60) add('aviso',`Intervalo de ${iv} minutos. O mínimo é de 1 hora; o tempo que faltar deve ser indenizado.`);
     else if(iv>120) add('aviso',`Intervalo de ${hm(iv)}, acima de 2 horas. Depende de acordo; verifique com o sindicato da categoria.`);
     if(semana<=42.0001) add('ok',`1ª etapa (a partir de 16/12/2026): média de ${hm(semana*60)} por semana, dentro de 42 h.`);
-    else add('erro',`1ª etapa (a partir de 16/12/2026): média de ${hm(semana*60)} por semana, acima de 42 h. Ajuste a escala com o sindicato da categoria.`);
+    else add('erro',`1ª etapa (a partir de 16/12/2026): média de ${hm(semana*60)} por semana, acima de 42 h. As horas acima do limite precisam ser compensadas ou pagas como extras, conforme o acordo ou a convenção da categoria.`);
     if(semana<=40.0001) add('ok',`2ª etapa (a partir de 16/12/2027): média de ${hm(semana*60)} por semana, dentro de 40 h.`);
-    else add('aviso',`2ª etapa (a partir de 16/12/2027): média de ${hm(semana*60)} por semana, acima de 40 h. A escala precisará ser revisada até 15/12/2027, com o sindicato da categoria.`);
+    else add('aviso',`2ª etapa (a partir de 16/12/2027): média de ${hm(semana*60)} por semana, acima de 40 h. As horas acima do limite precisarão ser compensadas ou pagas como extras, conforme o acordo ou a convenção da categoria.`);
     add('ok','Folgas: a escala alterna semanas com 3 e 4 dias de descanso, acima dos 2 dias semanais exigidos.');
     if(night+prorr>0) add('info',`${hm(night+prorr)} de trabalho noturno por plantão${prorr?`, incluindo ${hm(prorr)} de prorrogação após as 5h`:''}. Essas horas têm adicional noturno de no mínimo 20% e hora reduzida.`);
-    add('info','A 12x36 depende de previsão em acordo ou convenção coletiva. Verifique com o sindicato da categoria e acompanhe uma possível nova legislação para jornadas diferenciadas e setores essenciais.');
+    add('info','A 12x36 continua válida, inclusive em atividade insalubre, quando prevista em acordo ou convenção coletiva (Portaria MTE 2.041/2026). Confira a convenção da sua categoria.');
 
     const div=s.div>0?s.div:220, h0=s.sal/div, h1=s.sal/200;
     $('x_kpis').innerHTML=`

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Informativo: novas regras da jornada 5x2 | Razonet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EFF3F8;--surface:#FFFFFF;--ink:#1C232D;--soft:rgba(28,35,45,.74);--title:#003159;--accent:#0171EB;--line:#CCE3FB;--tint:#E6F0FC;--warn:#F8E5E3;--warnline:#C0392B;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--bg:#1C232D;--surface:#0E2A45;--ink:#EFF3F8;--soft:rgba(239,243,248,.74);--title:#FFFFFF;--accent:#4B9AF1;--line:rgba(204,227,251,.22);--tint:rgba(75,154,241,.14);--warn:rgba(248,229,227,.10);--warnline:#E8877C;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter','Segoe UI',-apple-system,sans-serif;line-height:1.6;font-size:16px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:#003159;color:#fff;padding:20px 0 40px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:22px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.brand small{display:block;font-weight:500;font-size:12px;color:#CCE3FB}
+.back{color:#CCE3FB;font-size:14px;font-weight:600;text-decoration:none}
+.back:hover{color:#fff}
+h1{font-size:clamp(28px,4.6vw,40px);line-height:1.12;letter-spacing:-.02em;margin:32px 0 12px}
+header p{color:#CCE3FB;margin:0;max-width:62ch}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill{background:#0171EB;color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.pill.alt{background:rgba(255,255,255,.12)}
+main{padding:28px 0 56px}
+main.wrap{padding-top:28px;padding-bottom:56px}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:28px}
+.toc b{color:var(--title);font-size:15px}
+.toc ol{margin:10px 0 0;padding-left:22px;columns:2;column-gap:28px;font-size:14.5px}
+.toc li{break-inside:avoid;margin:3px 0}
+.toc a{color:var(--accent);text-decoration:none;font-weight:600}
+.toc a:hover{text-decoration:underline}
+section{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-bottom:18px}
+section.special{border-top:5px solid #0171EB}
+h2{color:var(--title);font-size:22px;line-height:1.25;letter-spacing:-.01em;margin:0 0 6px}
+.eyebrow{color:var(--accent);font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin:0 0 4px}
+h3{color:var(--title);font-size:16.5px;margin:20px 0 6px}
+p{margin:8px 0}
+ul{margin:8px 0;padding-left:22px}
+li{margin:5px 0}
+strong{color:var(--title)}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.sum{background:var(--tint);border-radius:12px;padding:14px 16px}
+.sum b{display:block;color:var(--title);font-size:15.5px;margin-bottom:2px}
+.sum span{font-size:14.5px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#003159;color:#fff;font-weight:600}
+th:first-child{border-top-left-radius:8px}th:last-child{border-top-right-radius:8px}
+td:first-child{font-weight:600;color:var(--title);white-space:nowrap}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.tl div{border-top:4px solid var(--line);padding:10px 4px 0}
+.tl div.on{border-top-color:#0171EB}
+.tl b{display:block;color:var(--title);font-size:16px}
+.tl span{font-size:14px;color:var(--soft)}
+.callout{background:var(--tint);border-left:4px solid #0171EB;border-radius:10px;padding:14px 16px;margin:14px 0;font-size:15px}
+.warn{background:var(--warn);border-left:4px solid var(--warnline);border-radius:10px;padding:14px 16px;margin:14px 0;font-size:15px}
+.path{background:#003159;color:#fff;border-radius:10px;padding:14px 16px;font-weight:600;margin:12px 0}
+.path em{font-style:normal;color:#4B9AF1;padding:0 6px}
+.check{list-style:none;padding-left:0}
+.check li{padding-left:28px;position:relative}
+.check li::before{content:"✓";position:absolute;left:4px;top:0;color:#0171EB;font-weight:800}
+.cta{text-align:center;margin-top:28px}
+.btn{display:inline-block;background:#0171EB;color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:14px 28px;border-radius:12px;margin:4px}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.btn:hover{filter:brightness(.92)}
+.cta p{margin:12px 0 0;font-size:14px;color:var(--soft)}
+.cta p a{color:var(--accent);font-weight:600}
+.src{font-size:13.5px;color:var(--soft)}
+.src a{color:var(--accent)}
+footer{background:#1C232D;color:#EFF3F8;font-size:12.5px;padding:20px 0}
+footer p{margin:0;opacity:.85}
+@media (max-width:640px){.toc ol{columns:1}section{padding:20px 18px}td:first-child{white-space:normal}}
+@media print{
+  :root{--bg:#fff;--surface:#fff;--ink:#1C232D;--soft:#444;--title:#003159;--accent:#0171EB;--line:#CCE3FB;--tint:#EFF3F8;--warn:#F8E5E3}
+  header{-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:12px 0 20px}
+  .back,.toc,.cta .btn,.noprint{display:none}
+  section{break-inside:auto;border:none;padding:8px 0;margin:0 0 6px}
+  h2{break-after:avoid}
+  th,.path,.pill{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:12.5px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="index.html">Razonet<small>Contabilidade Digital</small></a>
+      <a class="back" href="index.html">← Voltar aos simuladores</a>
+    </div>
+    <h1>Fim da escala 6x1: guia completo das novas regras de jornada</h1>
+    <p>Tudo o que a Emenda Constitucional nº 141/2026, a decisão do STF, o Decreto e as Portarias do Ministério do Trabalho definiram para a jornada 5x2, em um só lugar.</p>
+    <div class="pills"><span class="pill">Atualizado em 04/12/2026</span><span class="pill alt">42 h a partir de 16/12/2026</span><span class="pill alt">40 h a partir de 16/12/2027</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <nav class="toc" aria-label="Sumário">
+    <b>Neste informativo</b>
+    <ol>
+      <li><a href="#resumo">Resumo</a></li>
+      <li><a href="#prazos">Prazos</a></li>
+      <li><a href="#normas">As normas</a></li>
+      <li><a href="#jornada">Jornada e horas extras</a></li>
+      <li><a href="#descanso">Os 2 dias de descanso</a></li>
+      <li><a href="#domingos">Domingos e feriados</a></li>
+      <li><a href="#salario">Salário e divisor</a></li>
+      <li><a href="#banco">Banco de horas e compensação</a></li>
+      <li><a href="#casos">Casos específicos</a></li>
+      <li><a href="#especiais">Regimes especiais (Portaria 2.141)</a></li>
+      <li><a href="#esocial">eSocial e fiscalização</a></li>
+      <li><a href="#fazer">O que fazer agora</a></li>
+    </ol>
+  </nav>
+
+  <section id="resumo">
+    <p class="eyebrow">1. Resumo</p>
+    <h2>O que muda, em poucas linhas</h2>
+    <div class="summary">
+      <div class="sum"><b>Jornada menor</b><span>De 44 h para 42 h semanais em 16/12/2026 e para 40 h em 16/12/2027.</span></div>
+      <div class="sum"><b>2 dias de descanso</b><span>Dois repousos semanais remunerados, um deles preferencialmente no domingo.</span></div>
+      <div class="sum"><b>Salário mantido</b><span>Nenhuma redução de salário, nem proporcional, inclusive nos pisos.</span></div>
+      <div class="sum"><b>Até 8 h por dia</b><span>Com exceção das 8h24 na etapa de 42 h, quando não houver acordo coletivo.</span></div>
+      <div class="sum"><b>Vale para todos</b><span>Toda empresa com empregado registrado, inclusive MEI, domésticos e rurais.</span></div>
+      <div class="sum"><b>eSocial</b><span>A nova jornada deve ser informada até 15/01/2027.</span></div>
+    </div>
+    <div class="callout"><strong>Nossa recomendação: vá direto para 40 horas.</strong> Com 8 horas por dia e 40 na semana, a empresa faz uma única alteração de contrato e não precisa mudar de novo em 2027.</div>
+  </section>
+
+  <section id="prazos">
+    <p class="eyebrow">2. Prazos</p>
+    <h2>Linha do tempo</h2>
+    <div class="tl">
+      <div><b>16/10/2026</b><span>Promulgação da Emenda nº 141/2026</span></div>
+      <div><b>Até 15/12/2026</b><span>Valem as regras atuais. Prazo para solicitar a alteração à Razonet</span></div>
+      <div class="on"><b>16/12/2026</b><span>1ª etapa: até 42 h semanais e 2 dias de descanso</span></div>
+      <div><b>15/01/2027</b><span>Prazo para informar a nova jornada no eSocial</span></div>
+      <div class="on"><b>16/12/2027</b><span>2ª etapa: até 40 h semanais. Fim da transição</span></div>
+    </div>
+    <p style="margin-top:16px">Outros prazos: empresas e sindicatos têm <strong>90 dias, a partir de 16/12/2026</strong>, para renegociar contrapartidas de acordos e convenções; nos <strong>90 primeiros dias de cada etapa</strong>, a fiscalização faz dupla visita; contratos com o poder público têm <strong>180 dias</strong>, contados da publicação da Emenda, para se adaptar.</p>
+  </section>
+
+  <section id="normas">
+    <p class="eyebrow">3. As normas</p>
+    <h2>O que regula a nova jornada</h2>
+    <table>
+      <thead><tr><th>Norma</th><th>O que define</th></tr></thead>
+      <tbody>
+        <tr><td>Emenda Constitucional nº 141/2026<br><span class="src">16/10/2026</span></td><td>Reduz a jornada para 42 h e depois 40 h semanais, garante 2 dias de descanso por semana e proíbe redução de salário.</td></tr>
+        <tr><td>Decisão liminar do STF<br><span class="src">12/11/2026</span></td><td>Permite as 42 h em 5 dias de até 8h24 sem hora extra até 15/12/2027, quando não houver acordo ou convenção firmados até 15/12/2026; abre 90 dias para renegociar; prevê lei em 180 dias para regimes diferenciados e pequenas empresas. Ainda pode ser revista pelo plenário.</td></tr>
+        <tr><td>Decreto nº 13.173/2026<br><span class="src">DOU 19/11/2026</span></td><td>Fixa os divisores: 210 para 42 h e 200 para 40 h.</td></tr>
+        <tr><td>Portaria MTE nº 2.041/2026<br><span class="src">DOU 23/11, retificada em 25/11/2026</span></td><td>Regras gerais: repousos, folgas por acordo, domingos, 12x36, banco de horas, horistas e comissionistas, turnos de revezamento e fiscalização.</td></tr>
+        <tr><td>Portaria MTE nº 2.141/2026<br><span class="src">DOU 03/12/2026, edição extra</span></td><td>Regimes especiais: categorias com compensação por acordo, atividades com longos períodos fora da base, telemarketing e atividades com limite em Norma Regulamentadora.</td></tr>
+        <tr><td>Nota Técnica eSocial S-1.3 nº 08/2026</td><td>Novos códigos de jornada e prazo até 15/01/2027 para o evento S-2206.</td></tr>
+      </tbody>
+    </table>
+    <div class="warn"><strong>Atenção:</strong> a liminar do STF ainda será julgada pelo plenário, e há uma ação da CNI (ADI 8.051) em andamento. As regras podem mudar; vamos atualizar este informativo se isso acontecer.</div>
+  </section>
+
+  <section id="jornada">
+    <p class="eyebrow">4. Jornada e horas extras</p>
+    <h2>Quantas horas a equipe pode trabalhar</h2>
+    <table>
+      <thead><tr><th>Período</th><th>Limite semanal</th><th>Limite diário</th></tr></thead>
+      <tbody>
+        <tr><td>Até 15/12/2026</td><td>44 h</td><td>8 h (regras atuais)</td></tr>
+        <tr><td>16/12/2026 a 15/12/2027</td><td>42 h</td><td>8 h, ou 8h24 em 5 dias sem hora extra se não houver acordo ou convenção firmados até 15/12/2026</td></tr>
+        <tr><td>A partir de 16/12/2027</td><td>40 h</td><td>8 h</td></tr>
+      </tbody>
+    </table>
+    <h3>Exemplos práticos</h3>
+    <ul>
+      <li><strong>40 h:</strong> segunda a sexta, 08:00 às 12:00 e 13:00 às 17:00, folga no sábado e no domingo.</li>
+      <li><strong>42 h:</strong> segunda a sexta, 08:00 às 12:00 e 13:00 às 17:24. Se a categoria tiver acordo ou convenção, vale o que foi negociado.</li>
+      <li><strong>42 h em 6 dias de 7 h não é possível:</strong> deixaria só 1 folga na semana.</li>
+    </ul>
+    <h3>Regras que continuam valendo</h3>
+    <ul>
+      <li>Hora extra eventual: até 2 horas por dia (1h36 na jornada de 8h24), sem passar de 10 horas no dia, com adicional de no mínimo 50%.</li>
+      <li>Intervalo de 1 a 2 horas para jornadas acima de 6 horas e de 15 minutos entre 4 e 6 horas.</li>
+      <li>11 horas de descanso entre o fim de uma jornada e o início da outra.</li>
+      <li>Trabalho noturno (22h às 5h): hora reduzida de 52min30s, com conversão obrigatória, e adicional de no mínimo 20%.</li>
+    </ul>
+    <h3>Quem já trabalha menos</h3>
+    <ul>
+      <li>Jornadas de 40 h ou menos (meio período, por exemplo) não são reduzidas, mas também passam a ter 2 dias de descanso.</li>
+      <li>Turnos ininterruptos de revezamento continuam em 6 horas por dia, salvo negociação coletiva.</li>
+    </ul>
+    <p>Usar hora extra todo mês para manter 44 h custa mais e gera risco trabalhista. Depois de reduzida, a jornada não pode voltar a aumentar (CLT, art. 468).</p>
+  </section>
+
+  <section id="descanso">
+    <p class="eyebrow">5. Os 2 dias de descanso</p>
+    <h2>Como funcionam os repousos</h2>
+    <ul>
+      <li>São <strong>2 repousos semanais remunerados de 24 horas cada</strong>. Não precisam ser seguidos.</li>
+      <li>Um deles deve ser <strong>preferencialmente no domingo</strong>.</li>
+      <li>Na folha, os 2 dias são remunerados juntos, como 1 dia de descanso.</li>
+    </ul>
+    <h3>Folgas que variam de semana para semana</h3>
+    <p>Só com acordo ou convenção coletiva. Pela Portaria MTE nº 2.041/2026:</p>
+    <ul>
+      <li>O mês precisa ter <strong>pelo menos 9 dias de repouso</strong> (8 em fevereiro). A conta é: dias do mês × 2 ÷ 7, arredondado para cima.</li>
+      <li>O empregado não pode trabalhar <strong>mais de 6 dias seguidos</strong> sem folga.</li>
+      <li>Pela decisão do STF, o acordo ou a convenção podem fixar outra forma de compensação das folgas, sem retirar os 2 dias de descanso.</li>
+    </ul>
+    <h3>Faltas</h3>
+    <p>A falta sem justificativa faz o empregado perder a remuneração do descanso. A semana vai de segunda a domingo, e o desconto é do descanso da semana seguinte à falta. Como os 2 dias são pagos juntos, o desconto é de 1 dia.</p>
+    <h3>Férias</h3>
+    <p>As férias não podem começar nos 2 dias antes de um feriado ou de um dia de descanso. Com folgas no sábado e no domingo, podem começar de segunda a quarta.</p>
+  </section>
+
+  <section id="domingos">
+    <p class="eyebrow">6. Domingos e feriados</p>
+    <h2>Trabalho aos domingos e feriados</h2>
+    <p>Só pode trabalhar aos domingos a atividade autorizada: as listadas no Anexo IV da Portaria MTP nº 671/2021 ou com autorização em lei (no comércio, Lei nº 10.101/2000 e convenção coletiva). Sem autorização, uma das 2 folgas é sempre o domingo.</p>
+    <table>
+      <thead><tr><th>Quem trabalha em escala de revezamento</th><th>Domingo de folga</th></tr></thead>
+      <tbody>
+        <tr><td>Regra geral</td><td>Ao menos 1 vez a cada 4 semanas (antes eram 7)</td></tr>
+        <tr><td>Comércio</td><td>Ao menos 1 vez a cada 3 semanas</td></tr>
+        <tr><td>Mulheres</td><td>A cada 15 dias</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li>Trabalho em dia de repouso é <strong>pago em dobro</strong>, salvo se a folga for dada na mesma semana.</li>
+      <li>No comércio, trabalhar em feriado depende de autorização em convenção coletiva, salvo as atividades do Anexo IV da Portaria 671/2021 (Portaria MTE nº 1.316/2026).</li>
+    </ul>
+  </section>
+
+  <section id="salario">
+    <p class="eyebrow">7. Salário e divisor</p>
+    <h2>Salário, valor da hora e divisor</h2>
+    <ul>
+      <li>O <strong>salário não pode ser reduzido</strong>, nem na proporção das horas, inclusive nos pisos da categoria.</li>
+      <li>O divisor é o número pelo qual o salário é dividido para achar o valor da hora, usado em horas extras, faltas e adicionais.</li>
+    </ul>
+    <table>
+      <thead><tr><th>Jornada semanal</th><th>Divisor</th><th>Exemplo: salário de R$ 2.200,00</th></tr></thead>
+      <tbody>
+        <tr><td>44 h (atual)</td><td>220</td><td>R$ 10,00 por hora</td></tr>
+        <tr><td>42 h</td><td>210</td><td>R$ 10,48 por hora (+4,76%)</td></tr>
+        <tr><td>40 h</td><td>200</td><td>R$ 11,00 por hora (+10%)</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li>A troca de divisor <strong>não é reajuste salarial</strong>. Um divisor mais favorável ao empregado previsto em convenção continua valendo (Tema 316 do TST).</li>
+      <li><strong>Horistas, diaristas, tarefeiros e comissionistas:</strong> o valor da hora, da diária, da tarefa ou da comissão é ajustado pela média dos 12 meses anteriores a 16/12/2026, para manter a remuneração mensal.</li>
+      <li>As alíquotas de encargos não mudam; o que muda é o custo de cada hora trabalhada.</li>
+    </ul>
+    <p class="noprint"><a href="simulador-custos.html" style="color:var(--accent);font-weight:700">Calcule o impacto na sua folha no simulador de custos →</a></p>
+  </section>
+
+  <section id="banco">
+    <p class="eyebrow">8. Banco de horas e compensação</p>
+    <h2>Banco de horas e compensação</h2>
+    <ul>
+      <li>Compensação de horas, banco de horas e folgas variáveis dependem de <strong>acordo ou convenção coletiva</strong>. Verifique a da sua categoria com o sindicato.</li>
+      <li>O <strong>saldo do banco de horas acumulado até 15/12/2026</strong> segue as regras do acordo antigo. A partir de 16/12/2026, o banco precisa respeitar a nova jornada.</li>
+      <li>Acordos e convenções firmados antes da Emenda podem ser renegociados em até 90 dias a partir de 16/12/2026.</li>
+    </ul>
+  </section>
+
+  <section id="casos">
+    <p class="eyebrow">9. Casos específicos</p>
+    <h2>Situações que geram mais dúvidas</h2>
+    <h3>Escala 12x36</h3>
+    <p>Continua válida, inclusive em atividade insalubre, quando prevista em acordo ou convenção. Se a média mensal de horas passar do novo limite semanal, as horas excedentes precisam ser compensadas ou pagas como extras, conforme o acordo. O divisor passa a 200 quando o atual for maior.</p>
+    <h3>Gerentes e cargos de confiança</h3>
+    <p>Ficam sem controle de jornada se tiverem poderes reais de gestão e salário pelo menos 40% maior que o do cargo efetivo (CLT, art. 62, II). Só o nome do cargo não basta. Continuam com direito aos 2 dias de descanso.</p>
+    <h3>Nível superior e salário alto</h3>
+    <p>Com nível superior e salário de 2,5 vezes o teto do INSS ou mais, ficam sem controle de jornada (EC 141, art. 8º). Os 2 dias de descanso continuam valendo.</p>
+    <h3>Estagiários e aprendizes</h3>
+    <p>O estagiário segue a Lei do Estágio (até 6 horas por dia e 30 por semana). O aprendiz tem jornada própria e, como empregado registrado, passa a ter 2 dias de descanso.</p>
+    <h3>MEI, microempresas e empresas de pequeno porte</h3>
+    <p>A regra vale para qualquer empregado registrado. O STF determinou uma lei de adaptação para ME e EPP em até 180 dias, sem afastar o limite semanal nem os 2 dias de descanso. Essa lei ainda não existe: planeje-se como se a regra valesse integralmente.</p>
+    <h3>Contratos com o poder público</h3>
+    <p>Têm 180 dias, contados da publicação da Emenda, para se adaptar.</p>
+  </section>
+
+  <section id="especiais" class="special">
+    <p class="eyebrow">10. Regimes especiais · Portaria MTE nº 2.141/2026 (03/12/2026)</p>
+    <h2>Atividades com regras próprias</h2>
+    <p>A Portaria publicada em 03/12/2026 trata de categorias com jornadas diferenciadas. <strong>Para a maioria das empresas, nada muda: vale a regra geral.</strong></p>
+    <h3>Compensação definida por acordo ou convenção</h3>
+    <p>Nestas categorias, a forma de compensar as horas e os descansos pode ser definida em acordo ou convenção coletiva:</p>
+    <ul>
+      <li>Telefonistas</li>
+      <li>Operadores de telemarketing</li>
+      <li>Trabalhadores em minas de subsolo</li>
+      <li>Artistas e técnicos em espetáculos de diversões</li>
+      <li>Radialistas</li>
+      <li>Serviços auxiliares do transporte aéreo</li>
+      <li>Jornalistas</li>
+    </ul>
+    <h3>Mais de 7 dias fora da base</h3>
+    <p>Para quem trabalha longos períodos longe da base, as folgas podem ser concedidas na volta:</p>
+    <ul>
+      <li>Motoristas de longa distância</li>
+      <li>Petroleiros</li>
+      <li>Aquaviários</li>
+      <li>Aeronautas</li>
+      <li>Mineração em local remoto</li>
+    </ul>
+    <p>As folgas acumuladas no período fora devem ser dadas no retorno, sem formar saldo para depois. As que ficarem pendentes no fim do contrato são pagas na rescisão.</p>
+    <h3>Telemarketing (NR-17)</h3>
+    <table>
+      <thead><tr><th>Período</th><th>Jornada</th></tr></thead>
+      <tbody>
+        <tr><td>Até 15/12/2027</td><td>7h12 por dia e 36 h por semana</td></tr>
+        <tr><td>16/12/2027 a 15/12/2028</td><td>6h48 por dia e 34 h por semana</td></tr>
+        <tr><td>A partir de 16/12/2028</td><td>6 h por dia e 30 h por semana, com as pausas da NR-17</td></tr>
+      </tbody>
+    </table>
+    <h3>Atividades com limite em Norma Regulamentadora</h3>
+    <p>Quando a jornada da atividade tem limite fixado em uma NR, a prorrogação segue as condições dessa norma.</p>
+    <div class="callout">Sua empresa está em uma dessas atividades? Confira a convenção coletiva da categoria e fale com o Departamento Pessoal da Razonet antes de montar a escala.</div>
+  </section>
+
+  <section id="esocial">
+    <p class="eyebrow">11. eSocial e fiscalização</p>
+    <h2>eSocial e fiscalização</h2>
+    <h3>eSocial</h3>
+    <ul>
+      <li>A nova jornada deve ser enviada no <strong>evento S-2206 até 15/01/2027</strong>, com os novos códigos de jornada.</li>
+      <li>Vale para quase todos os empregados, <strong>inclusive quem já trabalha 40 h</strong>. A nova jornada vale desde 16/12/2026.</li>
+      <li>A Razonet envia o evento a partir da solicitação feita na plataforma. Por isso, solicite até 15/12/2026.</li>
+    </ul>
+    <h3>Fiscalização</h3>
+    <p>Nos primeiros 90 dias de cada etapa, a fiscalização do trabalho faz <strong>dupla visita</strong>: primeiro orienta e só autua se a irregularidade continuar. Isso não dispensa a adaptação nem impede ações trabalhistas.</p>
+  </section>
+
+  <section id="fazer">
+    <p class="eyebrow">12. O que fazer agora</p>
+    <h2>Passo a passo para a sua empresa</h2>
+    <ul class="check">
+      <li>Liste os empregados e a jornada atual de cada um.</li>
+      <li>Confira a convenção coletiva da categoria: compensação, banco de horas, domingos e feriados.</li>
+      <li>Monte a nova escala no simulador de escalas e calcule o custo no simulador de custos.</li>
+      <li>Comunique a equipe por escrito e ajuste o ponto eletrônico (horários, limite de horas e 2 folgas).</li>
+      <li>Solicite a alteração à Razonet <strong>até 15/12/2026</strong>.</li>
+      <li>Colha a assinatura do empregado no termo aditivo e guarde o documento na empresa.</li>
+    </ul>
+    <h3>Como solicitar à Razonet</h3>
+    <p>Na plataforma da Razonet, acesse:</p>
+    <div class="path">Menu <em>›</em> Departamento Pessoal <em>›</em> Alteração Contratual</div>
+    <p>Informe os empregados, a nova jornada (entrada, intervalo e saída), os 2 dias de folga e a competência de início. Com isso, ajustamos o horário e o divisor na folha, preparamos o termo aditivo (40 h ou 42 h) e enviamos a alteração ao eSocial.</p>
+    <div class="cta">
+      <a class="btn" href="https://cliente.razonet.com.br" target="_blank" rel="noopener">Solicitar na área do cliente</a>
+      <a class="btn ghost noprint" href="index.html">Abrir os simuladores</a>
+      <a class="btn ghost noprint" href="javascript:window.print()">Salvar em PDF</a>
+      <p>Dúvidas? Fale com o Departamento Pessoal pelo <a href="https://wa.me/5549999936719" target="_blank" rel="noopener">WhatsApp (49) 99993-6719</a></p>
+    </div>
+  </section>
+
+  <p class="src">Fontes: Emenda Constitucional nº 141/2026; decisão liminar do STF de 12/11/2026; Decreto nº 13.173/2026; Portarias MTE nº 2.041/2026 e nº 2.141/2026; Portaria MTP nº 671/2021; Nota Técnica eSocial S-1.3 nº 08/2026; perguntas e respostas do MTE sobre a escala 5x2.</p>
+
+</main>
+<footer>
+  <div class="wrap">
+    <p>Informativo orientativo elaborado pela Razonet Contabilidade Digital, com base nas normas publicadas até 04/12/2026. Não substitui a análise do contrato de trabalho e da convenção coletiva da categoria.</p>
+  </div>
+</footer>
+</body>
+</html>
